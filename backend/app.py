@@ -20,4 +20,5 @@ def get_user_count():
     return jsonify({"count": user_count})
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    app.run(debug=False)
+
